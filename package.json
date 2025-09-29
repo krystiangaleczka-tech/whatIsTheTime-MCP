@@ -1,0 +1,24 @@
+{
+  "name": "timezone-mcp",
+  "version": "0.1.0",
+  "description": "Node.js MCP stdio server for local timezone queries",
+  "main": "src/index.js",
+  "bin": {
+    "timezone-mcp": "./bin/timezone-mcp"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node test_mcp.js",
+    "http": "node src/http-server.js"
+  },
+  "dependencies": {
+    "moment-timezone": "^0.5.44",
+    "luxon": "^3.4.4"
+  },
+  "keywords": ["mcp", "timezone", "server"],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

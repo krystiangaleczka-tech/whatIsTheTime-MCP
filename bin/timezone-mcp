@@ -1,0 +1,12 @@
+#!/usr/bin/env node
+const path = require('path');
+const { spawn } = require('child_process');
+
+const entry = path.resolve(__dirname, '..', 'src', 'index.js');
+const proc = spawn(process.execPath, [entry], { stdio: 'inherit' });
+
+proc.on('exit', (code, signal) => {
+  if (signal) process.kill(process.pid, signal);
+  process.exit(code == null ? 0 : code);
+});
+

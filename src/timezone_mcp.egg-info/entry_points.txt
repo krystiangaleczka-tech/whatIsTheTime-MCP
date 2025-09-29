@@ -1,0 +1,2 @@
+[console_scripts]
+timezone-mcp = timezone_mcp.cli:main
