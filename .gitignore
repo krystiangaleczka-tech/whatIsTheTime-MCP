@@ -1,0 +1,14 @@
+node_modules/
+.venv/
+dist/
+build/
+.DS_Store
+npm-debug.log*
+package-lock.json
+*.pyc
+__pycache__/
+*.egg-info/
+.env
+.idea/
+.vscode/
+
