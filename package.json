@@ -8,7 +8,7 @@
   },
   "scripts": {
     "start": "node src/index.js",
-    "test": "node test_mcp.js",
+    "test": "node test_tools.js",
     "http": "node src/http-server.js"
   },
   "dependencies": {
